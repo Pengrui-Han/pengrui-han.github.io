@@ -94,6 +94,7 @@
             <td style="padding:20px;width:100%;vertical-align:middle">
               <heading id="news">News</heading>
 	      <p>
+  <b>[Dec 2026]</b> We released our new preprint <a href="https://ulab-uiuc.github.io/self-awareness-index/">Self-Awareness in Frontier Language Models</a>.<br>
   <b>[Oct 2026]</b> Gave a guest lecture at <strong>Caltech</strong> on modularity &amp; using LLMs as model organisms to study intelligence.<br>
   <b>[Sep 2026]</b> Honored to be named a <a href="https://www.businesswire.com/news/home/20260918450995/en/Siebel-Scholars-Foundation-Announces-Class-of-2027"><strong>Siebel Scholar</strong>, Class of 2027</a>!<br>
   <b>[Sep 2026]</b> Our paper <a href="https://psychology-of-ai.github.io/psychometric-evaluation.html">Rethinking Psychometric Evaluation of LLMs</a> is accepted to <strong>NeurIPS 2026</strong>, with the <strong>Best Paper Award</strong> at the <a href="https://sites.google.com/view/icml-ctb/home">ICML CTB Workshop</a>! See you in Atlanta!<br>
@@ -363,6 +364,44 @@
               <p></p>
               <p>
                 Through circuit analyses across 46 tasks spanning language, formal reasoning, social reasoning, and physical reasoning, we find that LLMs develop a <strong>modular cognitive architecture mirroring the human brain</strong>: tasks drawing on the same network in humans recruit overlapping neurons in LLMs, whereas tasks drawing on different networks recruit distinct neurons. Modularity may be a fundamental principle of intelligent systems rather than a biological accident.
+              </p>
+            </td>
+          </tr>
+
+          <tr onmouseout="selfawareness_stop()" onmouseover="selfawareness_start()" id="selfawareness">
+            <td style="padding:5px;width:17%;vertical-align:middle">
+              <div class="one">
+                <div class="two" id='selfawareness_image'>
+                  <img src='images/self_awareness.png' width="150">
+                </div>
+                <img src='images/self_awareness.png' width="150">
+              </div>
+              <script type="text/javascript">
+                function selfawareness_start() {
+                  document.getElementById('selfawareness_image').style.opacity = "1";
+                }
+
+                function selfawareness_stop() {
+                  document.getElementById('selfawareness_image').style.opacity = "0";
+                }
+                selfawareness_stop()
+              </script>
+            </td>
+            <td style="padding:20px;width:83%;vertical-align:middle">
+              <a target="_blank" href="https://ulab-uiuc.github.io/self-awareness-index/">
+                <papertitle>Self-Awareness in Frontier Language Models</papertitle>
+              </a>
+              <br />
+              <strong>Pengrui Han</strong>, <a target="_blank" href="https://peiyang-song.github.io/">Peiyang Song</a>, <a target="_blank" href="https://www.linkedin.com/in/xueqiang-xu">Xueqiang Xu</a>, <a target="_blank" href="https://www.mit.edu/~geliu/">Ge Liu</a>, and <a target="_blank" href="https://cs.stanford.edu/~jiaxuan/">Jiaxuan You</a>
+              <br />
+              <em>Preprint</em>, 2026
+              <br />
+              <a target="_blank" href="https://arxiv.org/abs/2612.18003">arXiv</a>
+              /
+              <a target="_blank" href="https://ulab-uiuc.github.io/self-awareness-index/">project</a>
+              <p></p>
+              <p>
+                A missing piece of AI evaluation is <strong>self-awareness</strong>: whether a model has a sense of its own behavior, of what it is going to do before it does it. We argue it should be treated as a general dimension of evaluation, alongside capability, robustness, and generalization, and introduce the <strong>Self-Awareness Index</strong>, a framework that scores a model's predictions of its own behavior against what it actually does. Across 18 frontier models, we find that models have a largely relative sense of their own behavior, and that a general component of self-awareness emerges across behaviors.
               </p>
             </td>
           </tr>

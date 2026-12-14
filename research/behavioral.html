@@ -86,6 +86,44 @@
           <!-- Papers list -->
           <table style="width:100%;border:0px;border-spacing:0px;border-collapse:separate;margin-right:auto;margin-left:auto;"><tbody>
 
+            <tr onmouseout="selfawareness_stop()" onmouseover="selfawareness_start()" id="selfawareness">
+              <td style="padding:5px;width:17%;vertical-align:middle">
+                <div class="one">
+                  <div class="two" id='selfawareness_image'>
+                    <img src='../images/self_awareness.png' width="150">
+                  </div>
+                  <img src='../images/self_awareness.png' width="150">
+                </div>
+                <script type="text/javascript">
+                  function selfawareness_start() {
+                    document.getElementById('selfawareness_image').style.opacity = "1";
+                  }
+
+                  function selfawareness_stop() {
+                    document.getElementById('selfawareness_image').style.opacity = "0";
+                  }
+                  selfawareness_stop()
+                </script>
+              </td>
+              <td style="padding:20px;width:83%;vertical-align:middle">
+                <a target="_blank" href="https://ulab-uiuc.github.io/self-awareness-index/">
+                  <papertitle>Self-Awareness in Frontier Language Models</papertitle>
+                </a>
+                <br />
+                <strong>Pengrui Han</strong>, <a target="_blank" href="https://peiyang-song.github.io/">Peiyang Song</a>, <a target="_blank" href="https://www.linkedin.com/in/xueqiang-xu">Xueqiang Xu</a>, <a target="_blank" href="https://www.mit.edu/~geliu/">Ge Liu</a>, and <a target="_blank" href="https://cs.stanford.edu/~jiaxuan/">Jiaxuan You</a>
+                <br />
+                <em>Preprint</em>, 2026
+                <br />
+                <a target="_blank" href="https://arxiv.org/abs/2612.18003">arXiv</a>
+                /
+                <a target="_blank" href="https://ulab-uiuc.github.io/self-awareness-index/">project</a>
+                <p></p>
+                <p>
+                  A missing piece of AI evaluation is <strong>self-awareness</strong>: whether a model has a sense of its own behavior, of what it is going to do before it does it. We argue it should be treated as a general dimension of evaluation, alongside capability, robustness, and generalization, and introduce the <strong>Self-Awareness Index</strong>, a framework that scores a model's predictions of its own behavior against what it actually does. Across 18 frontier models, we find that models have a largely relative sense of their own behavior, and that a general component of self-awareness emerges across behaviors.
+                </p>
+              </td>
+            </tr>
+
             <tr onmouseout="personality_stop()" onmouseover="personality_start()" id="personality">
               <td style="padding:5px;width:17%;vertical-align:middle">
                 <div class="one">
