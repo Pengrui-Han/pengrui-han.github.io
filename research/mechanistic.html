@@ -123,6 +123,43 @@
               </td>
             </tr>
 
+            <tr onmouseout="representational_stop()" onmouseover="representational_start()" id="representational">
+              <td style="padding:5px;width:17%;vertical-align:middle">
+                <div class="one">
+                  <div class="two" id='representational_image'>
+                    <img src='../images/representational_control-1.png' width="150">
+                  </div>
+                  <img src='../images/representational_control-2.png' width="150">
+                </div>
+                <script type="text/javascript">
+                  function representational_start() {
+                    document.getElementById('representational_image').style.opacity = "1";
+                  }
+                  function representational_stop() {
+                    document.getElementById('representational_image').style.opacity = "0";
+                  }
+                  representational_stop()
+                </script>
+              </td>
+              <td style="padding:20px;width:83%;vertical-align:middle">
+                <a target="_blank" href="https://psychology-of-ai.github.io/representational-control.html">
+                  <papertitle>Representational Control over Self-Report &amp; Behavior Coherence in LLM Risk-Taking</papertitle>
+                </a>
+                <br />
+                <a target="_blank" href="https://www.rkocielnik.com/">Rafal D. Kocielnik</a>, <a target="_blank" href="https://peiyang-song.github.io/">Peiyang Song</a>, <strong>Pengrui Han</strong>, <a target="_blank" href="https://myrl.marmarel.is/">Myrl G. Marmarelis</a>, <a target="_blank" href="https://www.chia.cam.ac.uk/team/ramit-debnath">Ramit Debnath</a>, <a target="_blank" href="https://www.deanmobbslab.com/">Dean Mobbs</a>, and <a target="_blank" href="https://www.rmichaelalvarez.com/">R. Michael Alvarez</a>
+                <br />
+                <em>International Conference on Learning Representations (ICLR), 2027</em>
+                <br />
+                <a target="_blank" href="https://arxiv.org/abs/2610.04125">arXiv</a>
+                /
+                <a target="_blank" href="https://psychology-of-ai.github.io/representational-control.html">project</a>
+                <p></p>
+                <p>
+                  Is the gap between what LLMs say about themselves and how they act a prompting artifact, or does it live in their representations? Steering risk-taking across four open-weight LLMs, we find that trait-description directions move self-reports but leave behavior at chance, while directions from the model's own choices do the reverse. Composing the two lets us <strong>impose coherence or reverse it</strong>: flipping one direction's sign makes reported and enacted risk point opposite ways in 69-89% of cases.
+                </p>
+              </td>
+            </tr>
+
             <tr onmouseout="sharedcircuit_stop()" onmouseover="sharedcircuit_start()" id="sharedcircuit">
               <td style="padding:5px;width:17%;vertical-align:middle">
                 <div class="one">
